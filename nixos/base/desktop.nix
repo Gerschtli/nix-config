@@ -46,8 +46,6 @@ in
       environment.systemPackages = with pkgs; [
         exfat
         ntfs3g
-
-        jmtpfs # use like jmtpfs /mnt
       ];
 
       fonts = {

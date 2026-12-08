@@ -58,7 +58,6 @@
     packages = with pkgs; [
       asciidoctor
       bat
-      earthly
       fd
       glab
       go-task

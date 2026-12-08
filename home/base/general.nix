@@ -108,7 +108,7 @@ in
           PAGER = "${pkgs.less}/bin/less";
         };
 
-        stateVersion = "26.05";
+        stateVersion = "26.11";
       };
 
       programs.fzf.enable = true;

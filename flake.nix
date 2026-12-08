@@ -2,11 +2,11 @@
   description = "A collection of my system configs and dotfiles.";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-on-droid = {
@@ -103,7 +103,7 @@
       });
 
       inherit (nixpkgs.lib) listToAttrs;
-      inherit (flakeLib) mkApp mkDevShellJdk mkDevShellPhp mkHome mkNixOnDroid mkNixos;
+      inherit (flakeLib) mkApp mkDevShellJdk mkHome mkNixOnDroid mkNixos;
     in
     {
       homeConfigurations = listToAttrs [
@@ -146,7 +146,7 @@
       devShells = forEachSystem (system: listToAttrs [
         (mkDevShellJdk system "jdk21" { jdk = pkgs: pkgs.javaPackages.compiler.openjdk21; })
 
-        (mkDevShellPhp system "php82" { phpVersion = "82"; })
+        #(mkDevShellPhp system "php82" { phpVersion = "82"; })
       ]);
 
       formatter = forEachSystem (system: nix-formatter-pack.lib.mkFormatter formatterPackArgsFor.${system});

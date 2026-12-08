@@ -18,7 +18,7 @@ let
           cp -r firmware/* ${placeholder "out"}
         '';
 
-        stateVersion = "26.05";
+        stateVersion = "26.11";
       };
     };
 

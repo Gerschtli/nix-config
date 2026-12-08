@@ -108,7 +108,7 @@ in
 
     system = {
       configurationRevision = inputs.self.rev or "dirty";
-      stateVersion = "26.05";
+      stateVersion = "26.11";
     };
 
     time.timeZone = "Europe/Berlin";

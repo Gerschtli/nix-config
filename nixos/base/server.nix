@@ -67,9 +67,7 @@ in
       };
     };
 
-    services.journald.extraConfig = ''
-      SystemMaxUse=2G
-    '';
+    services.journald.settings.Journal.SystemMaxUse = "2G";
 
   };
 

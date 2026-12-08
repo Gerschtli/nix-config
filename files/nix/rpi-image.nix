@@ -29,7 +29,7 @@ let
 
       services.openssh.enable = true;
 
-      system.stateVersion = "26.05";
+      system.stateVersion = "26.11";
 
       # needed because wpa_supplicant fails on startup
       # see https://github.com/NixOS/nixpkgs/issues/82462
